@@ -1,0 +1,6 @@
+chat
+chat_asan
+*.o
+*.d
+*.log
+*.out
