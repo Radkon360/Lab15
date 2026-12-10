@@ -3,7 +3,7 @@
 *  Description: two-terminal chat program using POSIX message queues
 *  Author: Konrad Swierczek
 *  Assignment: CPE-2600 Lab 15 - Final Project (mqchat)
-*  Section: 123
+*  Section: 111
 *  Note: make
 *        ./chat -n alice -p bob      (terminal 1)
 *        ./chat -n bob -p alice      (terminal 2)

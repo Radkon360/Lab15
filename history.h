@@ -3,7 +3,7 @@
 *  Description: growing list of chat messages kept in dynamic memory
 *  Author: Konrad Swierczek
 *  Assignment: CPE-2600 Lab 15 - Final Project (mqchat)
-*  Section: 123
+*  Section: 111
 ***********************************************/
 #ifndef HISTORY_H
 #define HISTORY_H

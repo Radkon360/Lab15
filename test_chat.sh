@@ -1,7 +1,7 @@
 #!/bin/bash
 # Name: Konrad Swierczek
 # Assignment: CPE-2600 Lab 15 - Final Project (mqchat)
-# Section: 123
+# Section: 111
 # Description: Automatic test. Starts two chat programs, feeds them typed
 #              input from a script, and checks what each one received.
 #              Uses the made-up users "testa" and "testb" so it does not
