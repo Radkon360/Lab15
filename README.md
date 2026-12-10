@@ -90,6 +90,10 @@ Messages can be up to 200 characters.
 
 ## Sample session
 
+The screenshot below is a real run: alice is on the left and bob is on the right. Alice used `/help`, sent an urgent message with `!`, and checked `/history`. Bob received the urgent message marked `URGENT`.
+
+![Two terminals running mqchat](screenshot.png)
+
 Left terminal (alice):
 
     $ ./chat -n alice -p bob
